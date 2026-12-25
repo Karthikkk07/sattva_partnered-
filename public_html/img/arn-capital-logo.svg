@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 64" role="img" aria-label="ARN Invest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 64" role="img" aria-label="ARN Capital">
   <rect x="4" y="30" width="10" height="26" rx="1.5" fill="#9ccc3c"/>
   <rect x="18" y="19" width="10" height="37" rx="1.5" fill="#35a853"/>
   <rect x="32" y="6" width="10" height="50" rx="1.5" fill="#0b5d33"/>
   <text x="54" y="40" font-family="Montserrat,'Segoe UI',Arial,sans-serif" font-size="34" font-weight="800" fill="#0b5d33" letter-spacing="1">ARN</text>
-  <text x="56" y="56" font-family="Montserrat,'Segoe UI',Arial,sans-serif" font-size="13.5" font-weight="600" fill="#35a853" letter-spacing="7.2">INVEST</text>
+  <text x="56" y="56" font-family="Montserrat,'Segoe UI',Arial,sans-serif" font-size="13.5" font-weight="600" fill="#35a853" letter-spacing="7.2">CAPITAL</text>
 </svg>

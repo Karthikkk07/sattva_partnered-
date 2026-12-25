@@ -1,8 +1,8 @@
 <?php
 require __DIR__ . '/inc/layout.php';
-page_start('Sattva Apartments in Bangalore | Sattva Aangane, Songbird & Sattva City | ARN Invest',
-    'Book Sattva Group apartments in Bangalore with ARN Invest: Sattva Aangane (Old Madras Road), Sattva Songbird Phase II (Budigere Road) and Sattva City (Airport Road). 2, 3 & 4 BHK, site visits and cost sheets.',
-    'Sattva apartments Bangalore, Sattva Group projects, Sattva Aangane, Sattva Songbird, Sattva City, 3 BHK apartments Bangalore, luxury apartments Old Madras Road, apartments Airport Road Bangalore, ARN Invest Sattva',
+page_start('Sattva Apartments in Bangalore | Sattva Aangane, Songbird & Sattva City | ARN Capital',
+    'Book Sattva Group apartments in Bangalore with ARN Capital: Sattva Aangane (Old Madras Road), Sattva Songbird Phase II (Budigere Road) and Sattva City (Airport Road). 2, 3 & 4 BHK, site visits and cost sheets.',
+    'Sattva apartments Bangalore, Sattva Group projects, Sattva Aangane, Sattva Songbird, Sattva City, 3 BHK apartments Bangalore, luxury apartments Old Madras Road, apartments Airport Road Bangalore, ARN Capital Sattva',
     '/', 'home');
 ?>
 <section class="hero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.62),rgba(0,0,0,.15) 70%),url('img/aangane/aerial.jpg')">
@@ -34,7 +34,7 @@ page_start('Sattva Apartments in Bangalore | Sattva Aangane, Songbird & Sattva C
 <section class="band">
   <div class="wrap grid3">
     <div><h3>About Sattva Group</h3><p>Founded 1993 in Bengaluru, CRISIL AA/Stable rated, with about 80 million sq.ft. across 124 completed projects (as of April 2026).</p></div>
-    <div><h3>Why book with ARN Invest</h3><p>Shortlisting by budget and location, site visits, cost sheets and payment plans, and home loan help.</p></div>
+    <div><h3>Why book with ARN Capital</h3><p>Shortlisting by budget and location, site visits, cost sheets and payment plans, and home loan help.</p></div>
     <div><h3>Pre-launch advantage</h3><p>Sattva Songbird Phase II bookings open with just 5%. Limited inventory.</p></div>
   </div>
 </section>

@@ -25,7 +25,7 @@ function page_start($title, $desc, $keywords, $path, $active = '', $slug = '') {
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="./"><img src="img/arn-invest-logo.svg" alt="ARN Invest" width="190" height="53"></a>
+    <a class="brand" href="./"><img src="img/arn-capital-logo.svg" alt="ARN Capital" width="190" height="53"></a>
     <div class="partner"><span>In partnership with</span><img src="img/sattva-logo.png" alt="Sattva Group" width="64" height="43"></div>
     <nav id="nav">
       <a href="./"<?= $active === 'home' ? ' class="on"' : '' ?>>Home</a>
@@ -51,7 +51,7 @@ function page_end($interest = '') {
 <footer>
   <div class="wrap grid3">
     <div>
-      <img src="img/arn-invest-logo.svg" alt="ARN Invest" width="170" height="47" class="flogo">
+      <img src="img/arn-capital-logo.svg" alt="ARN Capital" width="170" height="47" class="flogo">
       <p>In partnership with Sattva Group. <?= e($cfg['tagline']) ?>. We help you choose, visit and book.</p>
     </div>
     <div>
@@ -66,7 +66,7 @@ function page_end($interest = '') {
     </div>
   </div>
   <div class="wrap legal">
-    *Prices are starting/indicative prices, subject to change without notice. Images, layouts and amenities in brochures are artistic impressions. Project details are as per Sattva Group material and the approvals of the competent authorities; the Agreement for Sale and RERA filings prevail. ARN Invest is a real estate advisor and not the developer. This is a prototype for review.
+    *Prices are starting/indicative prices, subject to change without notice. Images, layouts and amenities in brochures are artistic impressions. Project details are as per Sattva Group material and the approvals of the competent authorities; the Agreement for Sale and RERA filings prevail. ARN Capital is a real estate advisor and not the developer. This is a prototype for review.
   </div>
 </footer>
 <button class="enq" type="button" data-open-enquiry>ENQUIRE NOW</button>
