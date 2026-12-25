@@ -30,7 +30,7 @@ $projects = array(
             array('10 Acres', 'Premium development'),
             array('80%', 'Open spaces'),
             array('3.5 Acres', 'Lush greenery'),
-            array('977', 'Vastu-compliant residences'),
+            array('977', 'Vaastu-compliant residences'),
         ),
         'configs' => array(
             array('3 BHK', '1,800 - 2,300 sq.ft.', 'From Rs 2.69 Cr*'),
