@@ -86,7 +86,7 @@ function page_end($interest = '') {
 }
 
 function lead_form($interest = '') {
-    global $projects;
+    global $projects, $otherProjects;
     ?>
 <form class="lead" data-lead action="api-lead.php" method="post">
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -94,10 +94,17 @@ function lead_form($interest = '') {
   <label>Phone<input name="phone" type="tel" required pattern="[0-9+ ]{10,15}" maxlength="15" autocomplete="tel"></label>
   <label>Email (optional)<input name="email" type="email" maxlength="120" autocomplete="email"></label>
   <label>Interested in
-    <select name="project">
+    <select name="project" data-project-select>
+      <optgroup label="Featured with ARN Capital">
       <?php foreach ($projects as $p): ?>
       <option value="<?= e($p['name']) ?>"<?= $interest === $p['name'] ? ' selected' : '' ?>><?= e($p['name']) ?></option>
       <?php endforeach; ?>
+      </optgroup>
+      <optgroup label="Other ongoing Sattva Group projects">
+      <?php foreach ($otherProjects as $p): ?>
+      <option value="<?= e($p['name']) ?>"<?= $interest === $p['name'] ? ' selected' : '' ?>><?= e($p['name']) ?></option>
+      <?php endforeach; ?>
+      </optgroup>
       <option>Not sure yet</option>
     </select>
   </label>

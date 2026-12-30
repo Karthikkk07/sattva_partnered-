@@ -17,6 +17,7 @@ if (strlen($phone) < 10 || strlen($phone) > 14) out(false, 'Please enter a valid
 if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) out(false, 'Please enter a valid email.', 422);
 
 $allowed = array_map(function ($p) { return $p['name']; }, $projects);
+$allowed = array_merge($allowed, array_map(function ($p) { return $p['name']; }, $otherProjects));
 $allowed[] = 'Not sure yet';
 if (!in_array($project, $allowed, true)) $project = 'Not sure yet';
 

@@ -176,6 +176,61 @@ $extra = array(
 );
 foreach ($extra as $k => $v) { $projects[$k] = array_merge($projects[$k], $v); }
 
+// Other ongoing Sattva Group projects in Bangalore (source: sattvagroup.com/residential/on-going/bengaluru-on-going/).
+// These are not yet built out as full ARN Capital pages; cards link to the official Sattva Group page
+// but still route interest through the ARN Capital enquiry form so leads are captured.
+$otherProjects = array(
+    array(
+        'name' => 'Sattva Amritya',
+        'location' => 'South Bangalore, near Electronic City',
+        'desc' => 'Premium 1, 2 & 3 BHK apartments in South Bangalore, with connectivity to Electronic City, the Yellow Line Metro and NICE Road.',
+        'img' => 'https://sattvagroup.com/wp-content/uploads/2026/11/amritya-main-banner.webp',
+        'link' => 'https://sattvagroup.com/residential/on-going/bengaluru-on-going/sattva-amritya/',
+    ),
+    array(
+        'name' => 'Sattva Ekatra',
+        'location' => 'Off Doddaballapur Main Road, North Bangalore',
+        'desc' => 'Premium residential plots off Doddaballapur Main Road, North Bangalore, with configurable plot sizes and township amenities.',
+        'img' => 'https://sattvagroup.com/wp-content/uploads/2026/09/ekatra-main-banner-v1.webp',
+        'link' => 'https://sattvagroup.com/residential/on-going/bengaluru-on-going/sattva-ekatra/',
+    ),
+    array(
+        'name' => 'Sattva Aeropolis Phase II',
+        'location' => 'Near Kempegowda International Airport',
+        'desc' => 'Premium studios, 1 and 3 BHK homes near Bangalore International Airport, with modern amenities and long-term investment value.',
+        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/12/Tower-A.webp',
+        'link' => 'https://sattvagroup.com/residential/sattva-aeropolis-phase-2/',
+    ),
+    array(
+        'name' => 'Sattva Vasanta Cove',
+        'location' => 'Devanahalli, near Kempegowda International Airport',
+        'desc' => 'Premium studio and 1 BHK apartments at Devanahalli, near Bangalore Airport, with modern amenities and a spacious clubhouse.',
+        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/12/VASANTA-COVE-TOWER-VIEW-18K-26Nov2025-1.webp',
+        'link' => 'https://sattvagroup.com/residential/sattva-vasanta-cove/',
+    ),
+    array(
+        'name' => 'Sattva Aaranya',
+        'location' => 'Mysore Road, next to Jnanabharathi Metro',
+        'desc' => '3 & 4 BHK luxury homes on Mysore Road next to Jnanabharathi Metro, overlooking 600 acres of Bangalore University greenery.',
+        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/11/River-Cam.webp',
+        'link' => 'https://sattvagroup.com/residential/sattva-aaranya/',
+    ),
+    array(
+        'name' => 'Sattva Vasanta Skye',
+        'location' => '5 minutes from Kempegowda International Airport',
+        'desc' => 'A 16-acre premium residential community five minutes from Bengaluru airport, with three towers set against the Nandi Hills.',
+        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/05/banner.webp',
+        'link' => 'https://sattvagroup.com/residential/sattva-vasanta-skye/',
+    ),
+    array(
+        'name' => 'Sattva Park Cubix - Phase II',
+        'location' => '10 minutes from Kempegowda International Airport',
+        'desc' => '798 homes across seven towers with 75% greenery, 10 minutes from the airport with easy access to IT parks and shopping centres.',
+        'img' => 'https://sattvagroup.com/wp-content/uploads/2023/01/park-cubix-banner-1-V2.jpg',
+        'link' => 'https://sattvagroup.com/residential/sattva-park-cubix-phase-ii/',
+    ),
+);
+
 // Sattva City cost sheet (indicative). Values in rupees.
 $costSheet = array(
     'sizes' => array('2 BHK', '2.5 BHK', '3 BHK', '3.5 BHK', '4 BHK'),

@@ -1,7 +1,17 @@
 (function () {
   var modal = document.getElementById('enquiry');
+  var projectSelect = modal.querySelector('[data-project-select]');
   function toggle(open) { modal.hidden = !open; }
-  document.querySelectorAll('[data-open-enquiry]').forEach(function (b) { b.addEventListener('click', function () { toggle(true); }); });
+  document.querySelectorAll('[data-open-enquiry]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var project = b.getAttribute('data-project');
+      if (project && projectSelect) {
+        var hasOption = Array.prototype.some.call(projectSelect.options, function (o) { return o.value === project; });
+        if (hasOption) projectSelect.value = project;
+      }
+      toggle(true);
+    });
+  });
   document.querySelectorAll('[data-close-enquiry]').forEach(function (b) { b.addEventListener('click', function () { toggle(false); }); });
   modal.addEventListener('click', function (e) { if (e.target === modal) toggle(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') toggle(false); });

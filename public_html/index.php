@@ -38,4 +38,25 @@ page_start('Sattva Apartments in Bangalore | Sattva Aangane, Songbird & Sattva C
     <div><h3>Pre-launch advantage</h3><p>Sattva Songbird Phase II bookings open with just 5%. Limited inventory.</p></div>
   </div>
 </section>
+
+<section class="wrap sec" id="all-projects">
+  <h2>All ongoing Sattva Group projects in Bangalore</h2>
+  <p class="intro">ARN Capital currently has detailed pricing and floor plans ready for Sattva Aangane, Sattva Songbird and Sattva City. The projects below are also live with Sattva Group - tell us which one interests you and we'll get you the latest pricing, availability and a site visit.</p>
+  <div class="cards mini">
+    <?php foreach ($otherProjects as $op): ?>
+    <div class="card mini-card">
+      <div class="ph" style="background-image:url('<?= e($op['img']) ?>')"><span class="badge">Ongoing</span></div>
+      <div class="cb">
+        <h3><?= e($op['name']) ?></h3>
+        <p class="small"><?= e($op['location']) ?></p>
+        <p class="muted small"><?= e($op['desc']) ?></p>
+        <div class="mini-actions">
+          <button class="pill" type="button" data-open-enquiry data-project="<?= e($op['name']) ?>">Get a call back</button>
+          <a class="extlink small" href="<?= e($op['link']) ?>" target="_blank" rel="noopener">Sattva Group project page &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <?php endforeach; ?>
+  </div>
+</section>
 <?php page_end(); ?>

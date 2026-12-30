@@ -38,6 +38,13 @@ h3{color:var(--g)}
 .cb h3{margin:0 0 4px}
 .price{color:var(--g2)}
 .band{background:var(--soft);padding:48px 0}
+.cards.mini{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.mini-card .ph{height:150px}
+.mini-card .cb{padding:14px 16px 18px}
+.mini-card h3{font-size:18px}
+.mini-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:10px}
+.mini-actions .pill{margin-left:0;padding:9px 18px;font-size:14px}
+.extlink{text-decoration:none;font-weight:600;white-space:nowrap}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px 36px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
