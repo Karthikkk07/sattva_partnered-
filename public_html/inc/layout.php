@@ -86,7 +86,7 @@ function page_end($interest = '') {
 }
 
 function lead_form($interest = '') {
-    global $projects, $otherProjects;
+    global $projects, $otherProjects, $completedProjects;
     ?>
 <form class="lead" data-lead action="api-lead.php" method="post">
   <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -102,6 +102,11 @@ function lead_form($interest = '') {
       </optgroup>
       <optgroup label="Other ongoing Sattva Group projects">
       <?php foreach ($otherProjects as $p): ?>
+      <option value="<?= e($p['name']) ?>"<?= $interest === $p['name'] ? ' selected' : '' ?>><?= e($p['name']) ?></option>
+      <?php endforeach; ?>
+      </optgroup>
+      <optgroup label="Completed Sattva Group projects">
+      <?php foreach ($completedProjects as $p): ?>
       <option value="<?= e($p['name']) ?>"<?= $interest === $p['name'] ? ' selected' : '' ?>><?= e($p['name']) ?></option>
       <?php endforeach; ?>
       </optgroup>

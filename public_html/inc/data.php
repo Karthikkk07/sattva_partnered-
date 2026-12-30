@@ -179,56 +179,86 @@ foreach ($extra as $k => $v) { $projects[$k] = array_merge($projects[$k], $v); }
 // Other ongoing Sattva Group projects in Bangalore (source: sattvagroup.com/residential/on-going/bengaluru-on-going/).
 // These are not yet built out as full ARN Capital pages; cards link to the official Sattva Group page
 // but still route interest through the ARN Capital enquiry form so leads are captured.
+// Images are downloaded and served locally because sattvagroup.com blocks hotlinked embeds.
 $otherProjects = array(
     array(
         'name' => 'Sattva Amritya',
         'location' => 'South Bangalore, near Electronic City',
         'desc' => 'Premium 1, 2 & 3 BHK apartments in South Bangalore, with connectivity to Electronic City, the Yellow Line Metro and NICE Road.',
-        'img' => 'https://sattvagroup.com/wp-content/uploads/2026/11/amritya-main-banner.webp',
+        'img' => 'img/other/amritya.webp',
         'link' => 'https://sattvagroup.com/residential/on-going/bengaluru-on-going/sattva-amritya/',
     ),
     array(
         'name' => 'Sattva Ekatra',
         'location' => 'Off Doddaballapur Main Road, North Bangalore',
         'desc' => 'Premium residential plots off Doddaballapur Main Road, North Bangalore, with configurable plot sizes and township amenities.',
-        'img' => 'https://sattvagroup.com/wp-content/uploads/2026/09/ekatra-main-banner-v1.webp',
+        'img' => 'img/other/ekatra.webp',
         'link' => 'https://sattvagroup.com/residential/on-going/bengaluru-on-going/sattva-ekatra/',
+    ),
+    array(
+        'name' => 'Sattva Lumina',
+        'location' => 'Doddaballapura Main Road, Yelahanka',
+        'desc' => 'Smart studio, 1, 2 & 3 BHK apartments on 13.88 acres overlooking Nagadasanahalli lake, with an in-house 25,000 sq.ft. retail mall.',
+        'img' => 'img/other/lumina.webp',
+        'link' => 'https://sattvagroup.com/residential/sattva-lumina/',
     ),
     array(
         'name' => 'Sattva Aeropolis Phase II',
         'location' => 'Near Kempegowda International Airport',
         'desc' => 'Premium studios, 1 and 3 BHK homes near Bangalore International Airport, with modern amenities and long-term investment value.',
-        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/12/Tower-A.webp',
+        'img' => 'img/other/aeropolis2.webp',
         'link' => 'https://sattvagroup.com/residential/sattva-aeropolis-phase-2/',
     ),
     array(
         'name' => 'Sattva Vasanta Cove',
         'location' => 'Devanahalli, near Kempegowda International Airport',
         'desc' => 'Premium studio and 1 BHK apartments at Devanahalli, near Bangalore Airport, with modern amenities and a spacious clubhouse.',
-        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/12/VASANTA-COVE-TOWER-VIEW-18K-26Nov2025-1.webp',
+        'img' => 'img/other/vasanta-cove.webp',
         'link' => 'https://sattvagroup.com/residential/sattva-vasanta-cove/',
     ),
     array(
         'name' => 'Sattva Aaranya',
         'location' => 'Mysore Road, next to Jnanabharathi Metro',
         'desc' => '3 & 4 BHK luxury homes on Mysore Road next to Jnanabharathi Metro, overlooking 600 acres of Bangalore University greenery.',
-        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/11/River-Cam.webp',
+        'img' => 'img/other/aaranya.webp',
         'link' => 'https://sattvagroup.com/residential/sattva-aaranya/',
     ),
     array(
         'name' => 'Sattva Vasanta Skye',
         'location' => '5 minutes from Kempegowda International Airport',
         'desc' => 'A 16-acre premium residential community five minutes from Bengaluru airport, with three towers set against the Nandi Hills.',
-        'img' => 'https://sattvagroup.com/wp-content/uploads/2025/05/banner.webp',
+        'img' => 'img/other/vasanta-skye.webp',
         'link' => 'https://sattvagroup.com/residential/sattva-vasanta-skye/',
     ),
     array(
         'name' => 'Sattva Park Cubix - Phase II',
         'location' => '10 minutes from Kempegowda International Airport',
         'desc' => '798 homes across seven towers with 75% greenery, 10 minutes from the airport with easy access to IT parks and shopping centres.',
-        'img' => 'https://sattvagroup.com/wp-content/uploads/2023/01/park-cubix-banner-1-V2.jpg',
+        'img' => 'img/other/park-cubix2.jpg',
         'link' => 'https://sattvagroup.com/residential/sattva-park-cubix-phase-ii/',
     ),
+);
+
+// Completed Sattva Group projects in Bengaluru (source: sattvagroup.com/residential/completed/bengaluru-completed/).
+// Shown as a lighter-weight directory since brochures/pricing are no longer current; ARN Capital can still
+// help with resale, possession and documentation enquiries on these.
+$completedProjects = array(
+    array('name' => 'Sattva Senorita', 'location' => 'Bengaluru', 'desc' => 'Spacious 2 & 3 BHK apartments and 4 BHK duplexes.', 'img' => 'img/completed/senorita.jpg', 'link' => 'https://sattvagroup.com/residential/sattva-senorita/'),
+    array('name' => 'Sattva Northland', 'location' => 'Hennur Main Road, Bengaluru', 'desc' => 'On the fast-developing Hennur Main Road, en route to the airport.', 'img' => 'img/completed/northland.jpg', 'link' => 'https://sattvagroup.com/residential/sattva-northland/'),
+    array('name' => 'Sattva Celesta', 'location' => 'Bengaluru', 'desc' => 'Homes overlooking a placid lake amid green surroundings.', 'img' => 'img/completed/celesta.jpg', 'link' => 'https://sattvagroup.com/residential/sattva-celesta/'),
+    array('name' => 'Sattva Cadenza', 'location' => 'Bengaluru', 'desc' => 'Sophisticated design with a landscaped, water-body frontage.', 'img' => 'img/completed/cadenza.jpg', 'link' => 'https://sattvagroup.com/residential/sattva-cadenza/'),
+    array('name' => 'Sattva Aspire', 'location' => 'Bengaluru', 'desc' => 'Vaastu-designed homes for everyday living.', 'img' => 'img/completed/aspire.jpg', 'link' => 'https://sattvagroup.com/residential/sattva-aspire/'),
+    array('name' => 'Sattva Opus', 'location' => 'Tumkur Road, Bengaluru', 'desc' => 'Luxury 2 & 3 BHK apartments, ready-to-move options available.', 'img' => 'img/completed/opus.jpg', 'link' => 'https://sattvagroup.com/residential/opus/'),
+    array('name' => 'Sattva Misty Charm', 'location' => 'Off Kanakapura Main Road, Bengaluru', 'desc' => 'Premium apartments set in a naturally undulating, valley-like landscape.', 'img' => 'img/completed/misty-charm.jpg', 'link' => 'https://sattvagroup.com/residential/misty-charm/'),
+);
+
+// Sattva Group's other city offices and project directories. ARN Capital currently assists Bengaluru buyers;
+// these are listed for reference/completeness and link straight to the official Sattva Group pages.
+$otherCities = array(
+    array('city' => 'Hyderabad', 'link' => 'https://sattvagroup.com/residential/hyderabad/'),
+    array('city' => 'Pune', 'link' => 'https://sattvagroup.com/residential/on-going/pune-residential/'),
+    array('city' => 'Goa', 'link' => 'https://sattvagroup.com/residential/goa/'),
+    array('city' => 'Coimbatore', 'link' => 'https://sattvagroup.com/residential/on-going/coimbatore/'),
 );
 
 // Sattva City cost sheet (indicative). Values in rupees.

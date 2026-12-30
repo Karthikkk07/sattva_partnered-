@@ -15,11 +15,12 @@ page_start('Sattva Apartments in Bangalore | Sattva Aangane, Songbird & Sattva C
 </section>
 
 <section class="wrap sec">
-  <h2>Sattva projects</h2>
+  <h2>Most popular Sattva projects</h2>
+  <p class="intro">ARN Capital has full pricing, floor plans and site-visit support ready for these three - our most requested Sattva projects.</p>
   <div class="cards">
     <?php foreach ($projects as $p): ?>
     <a class="card" href="<?= e($p['file']) ?>">
-      <div class="ph" style="background-image:url('<?= e($p['hero']) ?>')"><span class="badge"><?= e($p['status']) ?></span></div>
+      <div class="ph" style="background-image:url('<?= e($p['hero']) ?>')"><span class="badge pop">Most popular</span></div>
       <div class="cb">
         <h3><?= e($p['name']) ?></h3>
         <p class="muted"><?= e($p['headline']) ?></p>
@@ -41,7 +42,7 @@ page_start('Sattva Apartments in Bangalore | Sattva Aangane, Songbird & Sattva C
 
 <section class="wrap sec" id="all-projects">
   <h2>All ongoing Sattva Group projects in Bangalore</h2>
-  <p class="intro">ARN Capital currently has detailed pricing and floor plans ready for Sattva Aangane, Sattva Songbird and Sattva City. The projects below are also live with Sattva Group - tell us which one interests you and we'll get you the latest pricing, availability and a site visit.</p>
+  <p class="intro">Beyond our 3 most popular projects above, here is every other ongoing Sattva Group project in Bangalore. Tell us which one interests you and we'll get you the latest pricing, availability and a site visit.</p>
   <div class="cards mini">
     <?php foreach ($otherProjects as $op): ?>
     <div class="card mini-card">
@@ -58,5 +59,36 @@ page_start('Sattva Apartments in Bangalore | Sattva Aangane, Songbird & Sattva C
     </div>
     <?php endforeach; ?>
   </div>
+</section>
+
+<section class="wrap sec" id="completed-projects">
+  <h2>Completed Sattva Group projects in Bengaluru</h2>
+  <p class="intro">Already delivered Sattva homes in Bengaluru. ARN Capital can still assist with resale, possession and documentation enquiries on these.</p>
+  <div class="cards mini">
+    <?php foreach ($completedProjects as $cp): ?>
+    <div class="card mini-card">
+      <div class="ph" style="background-image:url('<?= e($cp['img']) ?>')"><span class="badge done">Completed</span></div>
+      <div class="cb">
+        <h3><?= e($cp['name']) ?></h3>
+        <p class="small"><?= e($cp['location']) ?></p>
+        <p class="muted small"><?= e($cp['desc']) ?></p>
+        <div class="mini-actions">
+          <button class="pill" type="button" data-open-enquiry data-project="<?= e($cp['name']) ?>">Get a call back</button>
+          <a class="extlink small" href="<?= e($cp['link']) ?>" target="_blank" rel="noopener">Sattva Group project page &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <?php endforeach; ?>
+  </div>
+</section>
+
+<section class="wrap sec" id="other-cities">
+  <h2>Sattva Group beyond Bengaluru</h2>
+  <p class="intro">ARN Capital currently assists buyers in Bengaluru. Sattva Group also builds in these cities - browse their official project directories below.</p>
+  <ul class="city-list">
+    <?php foreach ($otherCities as $oc): ?>
+    <li><a href="<?= e($oc['link']) ?>" target="_blank" rel="noopener"><?= e($oc['city']) ?> &rarr;</a></li>
+    <?php endforeach; ?>
+  </ul>
 </section>
 <?php page_end(); ?>

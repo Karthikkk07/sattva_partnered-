@@ -18,6 +18,7 @@ if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) out(false, 'Ple
 
 $allowed = array_map(function ($p) { return $p['name']; }, $projects);
 $allowed = array_merge($allowed, array_map(function ($p) { return $p['name']; }, $otherProjects));
+$allowed = array_merge($allowed, array_map(function ($p) { return $p['name']; }, $completedProjects));
 $allowed[] = 'Not sure yet';
 if (!in_array($project, $allowed, true)) $project = 'Not sure yet';
 

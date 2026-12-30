@@ -47,3 +47,15 @@ form pre-filled with that project (so we still capture the lead), and a link to 
 
 Next: once ma'am/sir shares brochures and cost sheets for any of these 7, we can build full detail pages for them the same way we did
 for Aangane, Songbird and Sattva City.
+
+## Update: images fixed, Lumina + completed projects added, 3 marked as "Most Popular" (30 Dec, later same day)
+- Images on the "all ongoing projects" cards were broken because sattvagroup.com's CDN blocks hotlinked embeds (checked a
+  Referer header). Downloaded the real images and now serve them locally from `public_html/img/other/` and `public_html/img/completed/`.
+- Added **Sattva Lumina** (Yelahanka, Doddaballapura Main Road) to the ongoing projects grid - it was missing before.
+- Aangane, Songbird and Sattva City are now explicitly labelled **"Most popular Sattva projects"** at the top of the home page.
+- Added a **"Completed Sattva Group projects in Bengaluru"** section (Senorita, Northland, Celesta, Cadenza, Aspire, Opus,
+  Misty Charm) so resale/possession enquiries can also be captured.
+- Added a short **"Sattva Group beyond Bengaluru"** list linking to Sattva's own Hyderabad/Pune/Goa/Coimbatore project pages
+  for completeness, since ARN Capital currently only actively serves Bengaluru buyers.
+- `lead_form()` and `api-lead.php` updated so enquiries for any of these (ongoing or completed) are saved with the correct
+  project name instead of falling back to "Not sure yet".
