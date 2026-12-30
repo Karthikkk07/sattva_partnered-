@@ -9,6 +9,10 @@ $cfg = array(
     'email'        => 'anand@arninvest.in',
     'notify_email' => 'anand@arninvest.in',
     'notify_enabled' => false,
+    'address_lines' => array('P2, 4th Floor, No. 95, Gold Signature,', 'Mosque Road, Frazer Town,', 'Bengaluru, Karnataka - 560005'),
+    'hours'        => 'Mon - Sat, 10:00 AM - 6:30 PM',
+    'maps_query'   => '12.998681,77.615444',
+    'maps_url'     => 'https://www.google.com/maps/search/?api=1&query=Arn+Property+Advisors+Pvt+Ltd%2C+95+Mosque+Road%2C+Bengaluru%2C+Karnataka+560005',
 );
 if (is_file(__DIR__ . '/../config.local.php')) {
     $cfg = array_replace($cfg, require __DIR__ . '/../config.local.php');

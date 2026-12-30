@@ -59,3 +59,14 @@ for Aangane, Songbird and Sattva City.
   for completeness, since ARN Capital currently only actively serves Bengaluru buyers.
 - `lead_form()` and `api-lead.php` updated so enquiries for any of these (ongoing or completed) are saved with the correct
   project name instead of falling back to "Not sure yet".
+
+## Update: footer rebuilt to match AUM Capital's depth (30 Dec, later again)
+Footer only listed the 3 featured projects and had a plain 3-column layout. Rebuilt it to match the structure/depth used
+on the AUM Capital site:
+- **Quick links** column: Home, the 3 featured project pages, "All ongoing projects (8)" and "Completed projects (7)"
+  (anchor links to the home page sections), Contact.
+- **Visit & call us** column: full office address (P2, 4th Floor, No. 95, Gold Signature, Mosque Road, Frazer Town,
+  Bengaluru - 560005 - same building as AUM Capital/ARN Property Advisors), phone, WhatsApp, email and office hours, each
+  with an inline icon.
+- **Find us on the map** column: embedded Google Maps iframe plus a "Get directions" link.
+- Address/hours/map config added to `$cfg` in `inc/data.php` so it can be overridden later via `config.local.php`.

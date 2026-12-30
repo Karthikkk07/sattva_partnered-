@@ -84,11 +84,24 @@ th{background:var(--soft);color:var(--g)}
 .box{background:#fff;border-radius:16px;padding:26px;width:100%;max-width:420px;position:relative;max-height:92vh;overflow:auto}
 .box h3{margin:0 0 4px}
 .x{position:absolute;right:12px;top:6px;background:none;border:0;font-size:30px;cursor:pointer;color:var(--muted)}
-footer{background:#0a3b22;color:#cfe3d6;padding:40px 0 20px;margin-top:20px}
-footer a{display:block;color:#fff;text-decoration:none;padding:3px 0}
-footer h4{color:#fff;margin:0 0 8px}
+footer{background:#0a3b22;color:#cfe3d6;padding:50px 0 20px;margin-top:20px}
+footer a{color:#fff;text-decoration:none}
+footer h4{color:#fff;margin:0 0 16px;font-size:16px}
 .flogo{background:#fff;border-radius:10px;padding:6px 10px;margin-bottom:10px;height:auto}
-.legal{font-size:12px;opacity:.8;margin-top:28px;border-top:1px solid rgba(255,255,255,.15);padding-top:16px}
+.ftr-grid{display:grid;grid-template-columns:1.15fr .9fr 1fr 1.1fr;gap:36px;padding-bottom:36px}
+.ftr-links{list-style:none;margin:0;padding:0}
+.ftr-links li{margin-bottom:10px}
+.ftr-links a:hover{color:var(--lime)}
+.ftr-addr,.ftr-line{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px}
+.ftr-addr .ic,.ftr-line .ic{color:var(--lime);margin-top:3px;flex-shrink:0}
+.ftr-line a{font-weight:600}
+.ftr-line.muted{color:#9fc2ae;padding-left:28px}
+.map-box{border-radius:12px;overflow:hidden;border:2px solid rgba(255,255,255,.12)}
+.map-box iframe{display:block}
+.dir-link{display:inline-flex;align-items:center;gap:8px;margin-top:12px;color:var(--lime);font-weight:700;font-size:14px}
+.ftr-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:16px;font-size:12px}
+.ftr-bottom p{margin:0 0 8px}
+.ftr-bottom .disc{opacity:.8}
 @media(max-width:900px){
   .partner span{display:none}.partner{margin-left:8px;padding-left:8px}.partner img{height:34px}.brand img{height:40px}
   .burger{display:block}
@@ -97,4 +110,8 @@ footer h4{color:#fff;margin:0 0 8px}
   nav a{border-right:0;padding:10px 0}
   .pill{margin:8px 0 0}
   .enq{left:8px;padding:12px 18px}
+  .ftr-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .ftr-grid{grid-template-columns:1fr}
 }
