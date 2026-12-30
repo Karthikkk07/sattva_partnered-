@@ -87,7 +87,7 @@ function page_end($interest = '') {
     <div class="ftr-col">
       <h4>Find us on the map</h4>
       <div class="map-box">
-        <iframe loading="lazy" title="ARN Capital location" src="https://www.google.com/maps?q=<?= e($cfg['maps_query']) ?>&z=17&output=embed" width="100%" height="190" style="border:0" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe loading="lazy" title="ARN Capital location" src="https://www.google.com/maps?q=<?= rawurlencode($cfg['maps_query']) ?>&z=16&output=embed" width="100%" height="190" style="border:0" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
       <a class="dir-link" href="<?= e($cfg['maps_url']) ?>" target="_blank" rel="noopener"><?= site_icon('pin') ?> Get directions</a>
     </div>
