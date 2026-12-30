@@ -32,7 +32,7 @@ function page_start($title, $desc, $keywords, $path, $active = '', $slug = '') {
 <link rel="icon" href="img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/sattva.css">
+<link rel="stylesheet" href="css/sattva.css?v=3">
 </head>
 <body>
 <header class="top">
@@ -107,7 +107,7 @@ function page_end($interest = '') {
     <?php lead_form($interest); ?>
   </div>
 </div>
-<script src="js/site.js"></script>
+<script src="js/site.js?v=3"></script>
 </body>
 </html>
 <?php

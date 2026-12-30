@@ -11,9 +11,10 @@ $cfg = array(
     'notify_enabled' => false,
     'address_lines' => array('P2, 4th Floor, No. 95, Gold Signature,', 'Mosque Road, Frazer Town,', 'Bengaluru, Karnataka - 560005'),
     'hours'        => 'Mon - Sat, 10:00 AM - 6:30 PM',
-    // Using the business name (not guessed lat/lng) so the embed resolves to the actual "Arn Property Advisors Pvt" map pin.
-    'maps_query'   => 'Arn Property Advisors Pvt Ltd, Robertson Road, Frazer Town, Bengaluru',
-    'maps_url'     => 'https://www.google.com/maps/search/?api=1&query=Arn+Property+Advisors+Pvt+Ltd%2C+Robertson+Road%2C+Frazer+Town%2C+Bengaluru',
+    // Temporary: ARN Capital does not have its own verified Google Business Profile yet, so the map points to
+    // AUM Capital's listing (same building/office). Switch this to ARN's own profile once it's set up and verified.
+    'maps_query'   => 'AUM Capital, Fraser Town, Bengaluru',
+    'maps_url'     => 'https://maps.app.goo.gl/ZtTZpNmgVYgLdT9W8',
 );
 if (is_file(__DIR__ . '/../config.local.php')) {
     $cfg = array_replace($cfg, require __DIR__ . '/../config.local.php');
@@ -147,6 +148,51 @@ $projects = array(
         'rera'   => 'PRM/KA/RERA/1251/472/PR/270226/008494',
         'note'   => 'Tentative cost sheet, E & OE. Price subject to change without prior notice.',
     ),
+    'sattva-lumina' => array(
+        'name'   => 'Sattva Lumina',
+        'file'   => 'sattva-lumina',
+        'tag'    => 'Life redefined in Yelahanka',
+        'status' => 'Ongoing',
+        'title'  => 'Studio, 1, 2 & 3 BHK Apartments in Yelahanka | Sattva Lumina | ARN Capital',
+        'desc'   => 'Sattva Lumina on Doddaballapura Main Road, Yelahanka: smart studio, 1, 2 & 3 BHK apartments on 13.88 acres overlooking Nagadasanahalli lake, with an in-house retail mall. Book a site visit with ARN Capital.',
+        'keywords' => 'Sattva Lumina, apartments in Yelahanka, studio apartments Yelahanka, 1 BHK Yelahanka, 2 BHK apartments Yelahanka, 3 BHK apartments Yelahanka, Doddaballapura Main Road apartments, Sattva Group Yelahanka',
+        'location' => 'Doddaballapura Main Road, Yelahanka, Bengaluru',
+        'price'  => 'On request',
+        'intro'  => 'Nestled on 13.88 acres with 8 residential blocks of high-rise living overlooking Nagadasanahalli lake, with a 25,000 sq.ft. in-house retail mall.',
+        'stats'  => array(
+            array('13.88 Acres', 'Residential development'),
+            array('8', 'Residential blocks'),
+            array('G+29', 'Floors'),
+            array('45,000 sq.ft.', 'Clubhouse'),
+        ),
+        'configs' => array(
+            array('Studio', 'On request', 'On request'),
+            array('1 BHK', 'On request', 'On request'),
+            array('2 BHK', 'On request', 'On request'),
+            array('3 BHK', 'On request', 'On request'),
+        ),
+        'highlights' => array(
+            '8 residential blocks, G+29 floors, overlooking Nagadasanahalli lake',
+            '25,000 sq.ft. in-house retail mall across three floors with cafe and restaurant',
+            '45,000 sq.ft. clubhouse (G+3 floors)',
+            'Heated swimming pool with jacuzzi',
+            'Yoga terrace, meditation pavilion and aerobics room',
+            'ATM, convenience store and kiosk on site',
+        ),
+        'amenities' => array('Heated pool with jacuzzi', 'Gymnasium and health club', 'Party hall and terrace', 'Table tennis and billiards', 'Badminton court', 'Indoor games and golf simulator', 'Creche', "Kids' play area", 'Cricket practice net', 'Outdoor gym on lawn', 'Spa'),
+        'connectivity' => array(
+            array('Vishwa Vidyapeeth Takshashila', '350 m, 1 min'),
+            array('Chiguru Hospital', '500 m, 2 mins'),
+            array('Yelahanka Railway Station', '1 km, 5 mins'),
+            array('Sai Vidya Institute of Technology', '1.6 km, 7 mins'),
+            array('Presidency University', '3.9 km, 11 mins'),
+            array('The Galleria Mall', '9.5 km, 20 mins'),
+            array('Kempegowda Intl. Airport', '21 km, 35 mins'),
+        ),
+        'map'    => 'https://maps.app.goo.gl/N3h1A2jTieg7CDdB6?g_st=iwb',
+        'rera'   => 'PRM/KA/RERA/1251/472/PR/060924/007009',
+        'note'   => 'Prices on request pending the brochure/cost sheet; sizes and configurations tentative, verify before going live.',
+    ),
 );
 
 // Hero copy and images (extracted from the Sattva brochures).
@@ -178,6 +224,15 @@ $extra = array(
         'plans' => array(),
         'masterplan' => 'city/masterplan',
     ),
+    'sattva-lumina' => array(
+        'hero' => 'img/lumina/aerial.jpg',
+        'headline' => 'Life redefined in Yelahanka',
+        'subline' => 'Studio, 1, 2 & 3 BHK apartments - price on request',
+        'line2' => 'Overlooking Nagadasanahalli lake, with an in-house retail mall',
+        'gallery' => array('lumina/clubhouse' => 'Clubhouse', 'lumina/living' => 'Living space', 'lumina/clubhouse-terrace' => 'Clubhouse terrace', 'lumina/balcony' => 'Balcony view', 'lumina/cafe' => 'In-house cafe', 'lumina/pool' => 'Clubhouse pool', 'lumina/gym' => 'Gymnasium'),
+        'plans' => array(),
+        'masterplan' => 'lumina/masterplan',
+    ),
 );
 foreach ($extra as $k => $v) { $projects[$k] = array_merge($projects[$k], $v); }
 
@@ -199,13 +254,6 @@ $otherProjects = array(
         'desc' => 'Premium residential plots off Doddaballapur Main Road, North Bangalore, with configurable plot sizes and township amenities.',
         'img' => 'img/other/ekatra.webp',
         'link' => 'https://sattvagroup.com/residential/on-going/bengaluru-on-going/sattva-ekatra/',
-    ),
-    array(
-        'name' => 'Sattva Lumina',
-        'location' => 'Doddaballapura Main Road, Yelahanka',
-        'desc' => 'Smart studio, 1, 2 & 3 BHK apartments on 13.88 acres overlooking Nagadasanahalli lake, with an in-house 25,000 sq.ft. retail mall.',
-        'img' => 'img/other/lumina.webp',
-        'link' => 'https://sattvagroup.com/residential/sattva-lumina/',
     ),
     array(
         'name' => 'Sattva Aeropolis Phase II',

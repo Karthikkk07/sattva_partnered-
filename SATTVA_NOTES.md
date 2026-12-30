@@ -70,3 +70,17 @@ on the AUM Capital site:
   with an inline icon.
 - **Find us on the map** column: embedded Google Maps iframe plus a "Get directions" link.
 - Address/hours/map config added to `$cfg` in `inc/data.php` so it can be overridden later via `config.local.php`.
+
+## Update: Lumina promoted to Most Popular, map fixed, CSS cache-busted (30 Dec, evening)
+- **Sattva Lumina is now a 4th "Most popular" project** with its own full page (`sattva-lumina.php`), built the same way
+  as Aangane/Songbird/City: hero, stats, highlights, amenities, gallery, masterplan, connectivity table and RERA
+  (PRM/KA/RERA/1251/472/PR/060924/007009). Prices/sizes are "On request" until ma'am/sir shares the brochure - **update the
+  `configs` array in `inc/data.php` and this note once the PDF arrives.**
+- Images downloaded locally to `img/lumina/` (same hotlink-protection reason as before).
+- **Map pin fixed**: ARN Capital doesn't have its own verified Google Business Profile yet, so `maps_query`/`maps_url` in
+  `inc/data.php` now point to AUM Capital's listing (same office building) instead of a guessed/unverified "Arn Property
+  Advisors" query that was showing the wrong pin. Swap this back to ARN's own profile once it exists and is pushed.
+- **Fixed stale-footer-CSS complaint**: the footer looked broken (default bullets, icons on their own line) because the
+  browser had cached the old `css/sattva.css` - the file on the server was already correct. Added `?v=3` cache-busting to
+  the CSS and JS links in `inc/layout.php` so this won't happen again on future deploys (bump the version number next time
+  CSS/JS changes).
