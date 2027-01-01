@@ -32,7 +32,7 @@ function page_start($title, $desc, $keywords, $path, $active = '', $slug = '') {
 <link rel="icon" href="img/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="css/sattva.css?v=3">
+<link rel="stylesheet" href="css/sattva.css?v=5">
 </head>
 <body>
 <header class="top">
